@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Fila - UPA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>Atendimento UPA</h1>
+
+    <input type="hidden" id="indice">
+
+    <input type="text" id="nome" placeholder="Nome do paciente"> 
+    <input type="number" id="idade" placeholder="Idade"> 
+    <input type="text" id="sintoma" placeholder="Sintoma"> 
+    
+    <select id="prioridade"> 
+      <option value="1">Vermelha - Emergência</option> 
+      <option value="2">Amarela - Prioritário</option> 
+      <option value="3">Verde - Comum</option> 
+    </select>
+
+    <div class="botoes-acoes">
+        <button onclick="salvarPaciente()">Cadastrar Paciente</button> 
+        <button onclick="chamarProximo()" style="background: #2196F3; color: white;">Chamar Próximo</button> 
+    </div>
+
+    <h2>Fila de Espera</h2>
+    <p id="contador">Pacientes na fila: 0</p> 
+    
+    <div id="listaFila"></div> 
+
+    <button onclick="limparTudo()" style="margin-top: 20px; background: #f44336; color: white;">Limpar Fila</button> 
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
